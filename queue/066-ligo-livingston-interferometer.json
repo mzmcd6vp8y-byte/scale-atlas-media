@@ -1,0 +1,20 @@
+{
+	"id": "ligo-livingston-interferometer",
+	"no": "066",
+	"caption": "숲속 4km 관으로 블랙홀 충돌의 파동을 재요.\n빛이 거울 사이를 약 300번 오가며 1,000km 넘게 달려요.\n\n라이고 리빙스턴 간섭계 · LIGO Livingston\n출처: LIGO Caltech, Physics Today\n\n#스케일아틀라스 #라이고 #중력파 #블랙홀 #간섭계 #과학 #크기비교\n",
+	"video": {
+		"name": "7203f4a18ec49b3a.mp4",
+		"url": "https://mzmcd6vp8y-byte.github.io/scale-atlas-media/7203f4a18ec49b3a.mp4"
+	},
+	"cover": {
+		"name": "0187099c8b45d976.jpg",
+		"url": "https://mzmcd6vp8y-byte.github.io/scale-atlas-media/0187099c8b45d976.jpg"
+	},
+	"hashes": {
+		"video": "7203f4a18ec49b3abc2098f99a41c497a4715ed6d7b636d8f3b869537d982e82",
+		"cover": "0187099c8b45d976a442f3b9ab3a43e16c1ebc546a9a5c8fe132bae65aba0e7b",
+		"caption": "cf96a267e721d612e9e7b65bac298b5d1988ba57b8b09173e07febb75ebcf024"
+	},
+	"status": "queued",
+	"attempts": 0
+}

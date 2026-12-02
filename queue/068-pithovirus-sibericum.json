@@ -1,0 +1,20 @@
+{
+	"id": "pithovirus-sibericum",
+	"no": "068",
+	"caption": "현미경으로 볼 수 있을 만큼 큰 바이러스예요. 길이 1.5μm, 머리카락 굵기에 40개가 들어가요.\n그런데 DNA는 약 60만 쌍뿐이라, 더 작은 판도라바이러스보다 4배 넘게 적어요.\n\n피토바이러스 시베리쿰 · Pithovirus sibericum\n출처: PNAS, PMC 논문 (Legendre et al. 2014)\n#스케일아틀라스 #피토바이러스 #거대바이러스 #영구동토층 #바이러스 #생물학 #크기비교\n",
+	"video": {
+		"name": "953fdeb23295189b.mp4",
+		"url": "https://mzmcd6vp8y-byte.github.io/scale-atlas-media/953fdeb23295189b.mp4"
+	},
+	"cover": {
+		"name": "70f8964d1bd753e6.jpg",
+		"url": "https://mzmcd6vp8y-byte.github.io/scale-atlas-media/70f8964d1bd753e6.jpg"
+	},
+	"hashes": {
+		"video": "953fdeb23295189bda7a5764983405fdfd35de90c146ccc40b9d0864ce8d4e81",
+		"cover": "70f8964d1bd753e67bbec5b979192c02ff311cbd64e87d6c3af37641608fe9cf",
+		"caption": "9b4f67dcad4d7d3020a5745017a9f23140b8db9c1695603cfdca388bd0b3fd23"
+	},
+	"status": "queued",
+	"attempts": 0
+}

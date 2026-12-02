@@ -1,0 +1,20 @@
+{
+	"id": "spirostomum-ambiguum",
+	"no": "073",
+	"caption": "세포 하나가 0.005초 만에 몸을 확 줄여요.\n1mm 몸이 4분의 1로 움츠러드는데, 사람 근육보다 10배 빨라요.\n\n스피로스토뭄 암비구움 · Spirostomum ambiguum\n출처: Lannan et al. (PMC), NC State, Georgia Tech\n#스케일아틀라스 #스피로스토뭄 #섬모충 #초고속 #생물학 #미생물 #크기비교\n",
+	"video": {
+		"name": "71e7c756c043889b.mp4",
+		"url": "https://mzmcd6vp8y-byte.github.io/scale-atlas-media/71e7c756c043889b.mp4"
+	},
+	"cover": {
+		"name": "c4f8050310c07965.jpg",
+		"url": "https://mzmcd6vp8y-byte.github.io/scale-atlas-media/c4f8050310c07965.jpg"
+	},
+	"hashes": {
+		"video": "71e7c756c043889bf40d21590144217040514c01e6d50a2afbe42a933d98cdc0",
+		"cover": "c4f8050310c079653766d44352f8af869582fd23f43628b7a432a5177c0c9af0",
+		"caption": "622132ab4505a0cc2eac94e73525d0ffe4061984f78d983d7bea04da1c7eea94"
+	},
+	"status": "queued",
+	"attempts": 0
+}

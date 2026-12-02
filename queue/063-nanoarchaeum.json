@@ -1,0 +1,20 @@
+{
+	"id": "nanoarchaeum",
+	"no": "063",
+	"caption": "지름 400나노미터짜리 세포가 다른 세포에 업혀서 살아요.\n몸 재료를 만드는 유전자가 거의 없어서, 숙주에게서 받아 써요.\n\n나노아케움 에퀴탄스 · Nanoarchaeum equitans\n출처: PubMed, PMC 논문\n#스케일아틀라스 #나노아케움 #고세균 #미생물 #생물학 #기생 #크기비교\n",
+	"video": {
+		"name": "0d5386c86aa8f6fa.mp4",
+		"url": "https://mzmcd6vp8y-byte.github.io/scale-atlas-media/0d5386c86aa8f6fa.mp4"
+	},
+	"cover": {
+		"name": "54dc1396380f6100.jpg",
+		"url": "https://mzmcd6vp8y-byte.github.io/scale-atlas-media/54dc1396380f6100.jpg"
+	},
+	"hashes": {
+		"video": "0d5386c86aa8f6fa890a4670c94ece103d97fb7b9cf0e910bd2d8288f5f60c92",
+		"cover": "54dc1396380f610057271ad1902a2d5e68f8011466cee4b382ad6adeef61d0ab",
+		"caption": "75cac74124ca0c3fba1d05ecb82db78b0396ad2dbd86b102c1e2b41472d678ee"
+	},
+	"status": "queued",
+	"attempts": 0
+}

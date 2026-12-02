@@ -1,0 +1,20 @@
+{
+	"id": "great-blue-hole",
+	"no": "057",
+	"caption": "수심 5m 바다 한가운데 깊이 125m의 둥근 구멍이 있어요.\n물속 종유석은 한때 이곳이 공기 찬 동굴이었다는 흔적이에요.\n\n그레이트 블루홀 · Great Blue Hole\n출처: NASA Earth Observatory, ETH Zürich, Divers Alert Network, Cambrian Foundation\n\n#스케일아틀라스 #그레이트블루홀 #벨리즈 #바다 #종유석 #크기비교\n",
+	"video": {
+		"name": "7fedd8897964a530.mp4",
+		"url": "https://mzmcd6vp8y-byte.github.io/scale-atlas-media/7fedd8897964a530.mp4"
+	},
+	"cover": {
+		"name": "65554ba874e1d0ad.jpg",
+		"url": "https://mzmcd6vp8y-byte.github.io/scale-atlas-media/65554ba874e1d0ad.jpg"
+	},
+	"hashes": {
+		"video": "7fedd8897964a53070a3c2b2c6de84915daa2127dabe7d5a1c720e992716d736",
+		"cover": "65554ba874e1d0ad063906798c2a1d4325c6537e3ef7ae65b1ef336baad9fd2c",
+		"caption": "38e956583ab8aff97ef7a7a4454f22b8cf010c0ad0dceb89f9d48795bbd316f7"
+	},
+	"status": "queued",
+	"attempts": 0
+}

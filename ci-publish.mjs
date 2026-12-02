@@ -1,6 +1,6 @@
 // Daily publisher, run by GitHub Actions in the scale-atlas-media repo (copied there by syncQueue() in scripts/post.mjs,
 // with scripts/ci-publish.yml as its workflow), so posting works while the Mac is off. Node stdlib only.
-// queue/<no>-<id>.json is written by the Mac on approval: only approved episodes, in order, up to the first gap.
+// queue/<no>-<id>.json is written by the Mac on approval: only approved episodes, in number order (unapproved ones are passed over).
 // This posts the first unpublished one (at most one per KST day) to Instagram, then YouTube, then removes its media.
 //   status: queued -> publishing -> published | failed (3 attempts, then /retry <id> on Telegram)
 // DRY=1: check tokens and hosted files only. FORCE=1: ignore POST_TIME (manual run).

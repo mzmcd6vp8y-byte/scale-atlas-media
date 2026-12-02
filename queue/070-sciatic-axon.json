@@ -1,0 +1,20 @@
+{
+	"id": "sciatic-axon",
+	"no": "070",
+	"caption": "허리에서 발끝까지 이어진 세포 하나, 길이가 최대 1m예요.\n신호는 0.01초, 물자는 2.4일. 이웃 세포가 미토콘드리아를 건네주고, 생쥐에서 이를 막자 신경이 망가졌어요.\n\n좌골신경 축삭 · Sciatic nerve axon\n출처: PMC 논문(좌골신경 감각 축삭, 말이집), Alberta 신경과학 입문, Johnson 2015, 한국은행\n#스케일아틀라스 #좌골신경 #신경세포 #축삭 #인체 #생물학 #크기비교\n",
+	"video": {
+		"name": "069064fdede9c27d.mp4",
+		"url": "https://mzmcd6vp8y-byte.github.io/scale-atlas-media/069064fdede9c27d.mp4"
+	},
+	"cover": {
+		"name": "56de6a20dab1513a.jpg",
+		"url": "https://mzmcd6vp8y-byte.github.io/scale-atlas-media/56de6a20dab1513a.jpg"
+	},
+	"hashes": {
+		"video": "069064fdede9c27df50791ba3d031801331413cbeb01c6ef3666017ced546934",
+		"cover": "56de6a20dab1513a575e3d080385e7de681d5063a1363e8b4573bb524e1fc149",
+		"caption": "8bb0b231b326989e01153c845ac654c2524536f3c23860473e35f2ca53c6564b"
+	},
+	"status": "queued",
+	"attempts": 0
+}

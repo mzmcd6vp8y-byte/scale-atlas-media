@@ -1,0 +1,20 @@
+{
+	"id": "iter-central-solenoid",
+	"no": "059",
+	"caption": "이 자석의 힘이면 항공모함도 2m 들려요.\n높이 18m, 무게 1,000t짜리 ITER 중앙 솔레노이드는 고리 모듈 6개를 쌓아 만들어요.\n\nITER 중앙 솔레노이드 자석\n출처: ITER, General Atomics, World Nuclear News\n\n#스케일아틀라스 #ITER #핵융합 #초전도자석 #솔레노이드 #공학 #크기비교\n",
+	"video": {
+		"name": "9424bdc1e4ceb332.mp4",
+		"url": "https://mzmcd6vp8y-byte.github.io/scale-atlas-media/9424bdc1e4ceb332.mp4"
+	},
+	"cover": {
+		"name": "f3c80c49bcbef8e9.jpg",
+		"url": "https://mzmcd6vp8y-byte.github.io/scale-atlas-media/f3c80c49bcbef8e9.jpg"
+	},
+	"hashes": {
+		"video": "9424bdc1e4ceb332d46798ffeb5baac6bdcae66d6914dcb2b344eb14b0a8f9b4",
+		"cover": "f3c80c49bcbef8e92152d4e73d527003415bde249553c1d3e2a4d142809a1758",
+		"caption": "231eeaf57b3872c205b705f6cea0c41511deedd208a76a149b1fdc65c6cd4e16"
+	},
+	"status": "queued",
+	"attempts": 0
+}

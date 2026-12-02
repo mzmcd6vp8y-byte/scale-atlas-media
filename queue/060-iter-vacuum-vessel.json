@@ -1,0 +1,20 @@
+{
+	"id": "iter-vacuum-vessel",
+	"no": "060",
+	"caption": "1억 5천만 도를 강철 도넛 안에 가둬요.\n이 도넛은 9조각으로 만들었고, 그중 4조각은 한국이 만들었어요.\n\nITER 진공 용기 · ITER vacuum vessel\n출처: ITER Organization, Fusion for Energy, World Nuclear News\n#스케일아틀라스 #ITER #핵융합 #토카막 #공학 #에너지 #크기비교\n",
+	"video": {
+		"name": "c5ac59219ec0ef06.mp4",
+		"url": "https://mzmcd6vp8y-byte.github.io/scale-atlas-media/c5ac59219ec0ef06.mp4"
+	},
+	"cover": {
+		"name": "489f90ae1f3e0383.jpg",
+		"url": "https://mzmcd6vp8y-byte.github.io/scale-atlas-media/489f90ae1f3e0383.jpg"
+	},
+	"hashes": {
+		"video": "c5ac59219ec0ef066523677d607971e8711f288582097173576c3bff3aeab339",
+		"cover": "489f90ae1f3e0383c0ddc29570238de8659a118678cff0b20ed5ea5ecef6e189",
+		"caption": "a0e7cf28f5f604e2ac5b22618d6b67f1d42eb0017f174c8c0c722313194d049f"
+	},
+	"status": "queued",
+	"attempts": 0
+}

@@ -1,0 +1,20 @@
+{
+	"id": "nif-target-chamber",
+	"no": "067",
+	"caption": "레이저 192개가 후추알 하나를 눌러요.\n지름 10m 공 안에서 핵융합이 일어나요.\n\n국립점화시설 표적 챔버 · NIF target chamber\n출처: LLNL, OSTI, Physics Today\n\n#스케일아틀라스 #국립점화시설 #NIF #핵융합 #레이저 #과학 #크기비교\n",
+	"video": {
+		"name": "121079cf4b01a624.mp4",
+		"url": "https://mzmcd6vp8y-byte.github.io/scale-atlas-media/121079cf4b01a624.mp4"
+	},
+	"cover": {
+		"name": "cf66d3a348319e68.jpg",
+		"url": "https://mzmcd6vp8y-byte.github.io/scale-atlas-media/cf66d3a348319e68.jpg"
+	},
+	"hashes": {
+		"video": "121079cf4b01a624246c7a4784a857d9ecac7913512d535e42835794d96f2d86",
+		"cover": "cf66d3a348319e68a5f01c859760589c98a21c5f8c9de0b1b5fc2149d974c344",
+		"caption": "9b916c3a832849188fce5111e890ea38144c882c652c5b01e9d465f82eafe979"
+	},
+	"status": "queued",
+	"attempts": 0
+}

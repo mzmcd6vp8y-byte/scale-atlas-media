@@ -15,6 +15,7 @@
 		"cover": "65554ba874e1d0ad063906798c2a1d4325c6537e3ef7ae65b1ef336baad9fd2c",
 		"caption": "38e956583ab8aff97ef7a7a4454f22b8cf010c0ad0dceb89f9d48795bbd316f7"
 	},
-	"status": "queued",
-	"attempts": 0
+	"status": "publishing",
+	"attempts": 1,
+	"container": "18154228075561658"
 }

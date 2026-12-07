@@ -19,5 +19,11 @@
 	"attempts": 1,
 	"media": "17870113551675850",
 	"permalink": "https://www.instagram.com/reel/DgpKhR7Bmiy/",
-	"publishedAt": "2026-12-07T10:00:42.543Z"
+	"publishedAt": "2026-12-07T10:00:42.543Z",
+	"youtube": {
+		"id": "gulw-iAlKAg",
+		"privacy": "public",
+		"at": "2026-12-07T10:00:46.524Z"
+	},
+	"unhosted": true
 }

@@ -19,5 +19,11 @@
 	"attempts": 1,
 	"media": "18660451276045045",
 	"permalink": "https://www.instagram.com/reel/DgzdtovBut0/",
-	"publishedAt": "2026-12-11T10:01:42.826Z"
+	"publishedAt": "2026-12-11T10:01:42.826Z",
+	"youtube": {
+		"id": "sGemI2H0SPo",
+		"privacy": "public",
+		"at": "2026-12-11T10:01:45.944Z"
+	},
+	"unhosted": true
 }
